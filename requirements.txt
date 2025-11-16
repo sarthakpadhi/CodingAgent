@@ -1,0 +1,4 @@
+openai>=0.27.0
+autogen-core
+python-dotenv>=1.0.0
+streamlit>=1.28.0
