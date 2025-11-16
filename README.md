@@ -55,7 +55,6 @@ Here's an example of the application in action (creating a todo list app) with t
 ## Notes
 
 - Make sure you're using Python 3.12 as recommended
-- The UI currently does not update the checklist. Kindly let me know if you wish to see the final version with UI changes. 
 - Core functionality works and final code results will be available at the end of the workflow
 - **You should see the final generated files in the `output` folder** after the workflow completes
 
